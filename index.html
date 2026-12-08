@@ -1,0 +1,2872 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0B0B" />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Primary SEO & Identity Metadata -->
+  <title>Eralz (eralz411) — Discord Bot Developer | DartelX</title>
+  <meta name="description" content="Official portfolio of Eralz (إيرالز / eralz411), Discord Bot Developer specializing in BDScript 2 & Bot Designer for Discord (BDFD), and creator of DartelX." />
+  <meta name="keywords" content="Eralz, إيرالز, eralz411, DartelX, Discord Bot Developer, BDScript 2, Bot Designer for Discord, BDFD" />
+  <meta name="author" content="Eralz (eralz411)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://eralz411.github.io/" />
+
+  <!-- Official Favicon -->
+  <link rel="icon" type="image/png" href="https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png" />
+  <link rel="apple-touch-icon" href="https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eralz — eralz411" />
+  <meta property="og:url" content="https://eralz411.github.io/" />
+  <meta property="og:title" content="Eralz (eralz411) — Discord Bot Developer | DartelX" />
+  <meta property="og:description" content="Official developer portfolio of Eralz (إيرالز), specializing in BDScript 2 & Bot Designer for Discord (BDFD), featuring DartelX command documentation and official links." />
+  <meta property="og:image" content="https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Eralz (eralz411) — Discord Bot Developer | DartelX" />
+  <meta name="twitter:description" content="Discord Bot Developer specializing in BDScript 2 & Bot Designer for Discord (BDFD). Creator of DartelX." />
+  <meta name="twitter:image" content="https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png" />
+
+  <!-- Structured Data: Person (Eralz / eralz411) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://eralz411.github.io/#eralz",
+    "name": "Eralz",
+    "alternateName": ["إيرالز", "eralz411"],
+    "url": "https://eralz411.github.io/",
+    "image": "https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png",
+    "jobTitle": "Discord Bot Developer",
+    "knowsAbout": [
+      "BDScript 2",
+      "Bot Designer for Discord",
+      "BDFD",
+      "Discord Bot Architecture"
+    ],
+    "sameAs": [
+      "https://github.com/eralz411",
+      "https://www.youtube.com/@eralz411",
+      "https://www.tiktok.com/@eralz411",
+      "https://www.instagram.com/eralz411/"
+    ],
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://eralz411.github.io/"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: SoftwareApplication (DartelX) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://eralz411.github.io/#dartelx",
+    "name": "DartelX",
+    "applicationCategory": "CommunicationApplication",
+    "operatingSystem": "Discord",
+    "description": "DartelX is a modular Discord bot developed by Eralz (eralz411) using BDScript 2 and Bot Designer for Discord (BDFD), offering moderation, utilities, and leveling features.",
+    "image": "https://i.ibb.co/LzLWvfTr/C9-E2-F676-69-A7-4-C60-8-CCE-A18-B125-BF4-E1.png",
+    "url": "https://eralz411.github.io/#dartelx",
+    "installUrl": "https://discord.com/oauth2/authorize?client_id=1576332471547592774&scope=bot%20applications.commands&permissions=8866461766385663",
+    "author": {
+      "@id": "https://eralz411.github.io/#eralz"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, IBM Plex Sans Arabic, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-main: #0B0B0B;
+      --bg-card: #181311;
+      --bg-elevated: #211A17;
+      --accent: #A46A4E;
+      --accent-light: #E5BEA0;
+      --border-color: #3D2C24;
+      --text-primary: #FFFFFF;
+      --text-secondary: #999999;
+      --text-body: #C9BCB4;
+
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    html[dir="rtl"] {
+      font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      width: 100%;
+      overflow-x: hidden;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      padding-left: var(--safe-left);
+      padding-right: var(--safe-right);
+      padding-bottom: calc(28px + var(--safe-bottom));
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: rgba(164, 106, 78, 0.42);
+      color: #FFFFFF;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-light);
+      outline-offset: 3px;
+    }
+
+    /* Touch responsiveness for iPhone Safari & Gemini Canvas */
+    button,
+    a,
+    input,
+    .btn-primary,
+    .btn-secondary,
+    .btn-cmd,
+    .filter-tab,
+    .lang-btn,
+    .lang-option,
+    .mobile-menu-btn,
+    .nav-link,
+    .social-card {
+      touch-action: manipulation;
+      cursor: pointer;
+    }
+
+    input.search-input {
+      cursor: text;
+    }
+
+    /* Prevent nested icons/labels/SVG paths inside interactive elements from intercepting mobile taps */
+    .btn-primary *,
+    .btn-secondary *,
+    .btn-cmd *,
+    .filter-tab *,
+    .lang-btn *,
+    .lang-option *,
+    .mobile-menu-btn *,
+    .nav-link *,
+    .social-card *,
+    button svg,
+    button svg *,
+    a svg,
+    a svg * {
+      pointer-events: none !important;
+    }
+
+    /* Ambient Lighting Backdrop */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .ambient-orb-1 {
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(780px, 120vw);
+      height: 420px;
+      background: radial-gradient(circle, rgba(164, 106, 78, 0.16) 0%, rgba(101, 69, 54, 0.05) 48%, rgba(11, 11, 11, 0) 75%);
+      filter: blur(28px);
+      pointer-events: none;
+    }
+
+    .ambient-orb-2 {
+      position: absolute;
+      bottom: 8%;
+      right: -120px;
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(229, 190, 160, 0.06) 0%, rgba(11, 11, 11, 0) 70%);
+      filter: blur(36px);
+      pointer-events: none;
+    }
+
+    /* Layout Container */
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-inline: 24px;
+      }
+    }
+
+    .main-stack {
+      position: relative;
+      z-index: 10;
+      padding-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+
+    @media (min-width: 768px) {
+      .main-stack {
+        padding-top: 40px;
+        gap: 72px;
+      }
+    }
+
+    .section-anchor {
+      scroll-margin-top: calc(84px + var(--safe-top));
+    }
+
+    /* Solid Mocha Silhouette Icon Sizing */
+    .nav-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .feature-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .cmd-icon {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .social-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .btn-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    html[dir="rtl"] .rtl-flip {
+      transform: scaleX(-1);
+    }
+
+    /* NAVIGATION BAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      padding-top: var(--safe-top);
+      background: rgba(11, 11, 11, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(61, 44, 36, 0.85);
+    }
+
+    .navbar-inner {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 40px;
+      padding: 0 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #D6C9C1;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .nav-link:hover {
+      background-color: rgba(33, 26, 23, 0.9);
+      border-color: rgba(61, 44, 36, 0.8);
+      color: #FFFFFF;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-dropdown-wrap {
+      position: relative;
+      display: inline-flex;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 40px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFF7EE;
+      text-shadow: 0 1px 2px rgba(24, 12, 7, 0.45);
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+      border: 1.5px solid rgba(229, 190, 160, 0.34);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.24),
+        0 4px 12px rgba(0, 0, 0, 0.36);
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .lang-btn:hover {
+      background: linear-gradient(180deg, #986348 0%, #805038 55%, #613D2B 100%);
+      border-color: rgba(229, 190, 160, 0.56);
+    }
+
+    .lang-btn:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .lang-popover {
+      position: absolute;
+      top: calc(100% + 8px);
+      inset-inline-end: 0;
+      z-index: 95;
+      min-width: 172px;
+      padding: 6px;
+      background: linear-gradient(180deg, #241C18 0%, #181311 100%);
+      border: 1.5px solid var(--border-color);
+      border-radius: 16px;
+      box-shadow:
+        0 18px 36px rgba(0, 0, 0, 0.82),
+        inset 0 1px 0 rgba(229, 190, 160, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-6px) scale(0.98);
+      transform-origin: top right;
+      transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+    }
+
+    html[dir="rtl"] .lang-popover {
+      transform-origin: top left;
+    }
+
+    .lang-popover.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+    }
+
+    .lang-option {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: #E2D6CE;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: start;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .lang-option:hover {
+      background-color: rgba(164, 106, 78, 0.16);
+      color: #FFFFFF;
+    }
+
+    .lang-option[aria-checked="true"] {
+      background-color: rgba(164, 106, 78, 0.22);
+      border-color: rgba(164, 106, 78, 0.45);
+      color: #FFFFFF;
+    }
+
+    .lang-option-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-option .lang-check {
+      opacity: 0;
+      transition: opacity 0.14s ease;
+    }
+
+    .lang-option[aria-checked="true"] .lang-check {
+      opacity: 1;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      min-height: 40px;
+      padding: 0;
+      border-radius: 12px;
+      color: #FFF7EE;
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+      border: 1.5px solid rgba(229, 190, 160, 0.34);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.24),
+        0 4px 12px rgba(0, 0, 0, 0.36);
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .mobile-menu-btn:hover {
+      background: linear-gradient(180deg, #986348 0%, #805038 55%, #613D2B 100%);
+      border-color: rgba(229, 190, 160, 0.56);
+    }
+
+    .mobile-menu-btn:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .mobile-drawer {
+      position: relative;
+      z-index: 85;
+      padding: 12px 16px 16px;
+      background: rgba(18, 14, 12, 0.98);
+      border-top: 1px solid rgba(61, 44, 36, 0.75);
+      border-bottom: 1px solid var(--border-color);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mobile-drawer .nav-link {
+      width: 100%;
+      justify-content: center;
+      height: 44px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 13px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFF7EE;
+      text-shadow: 0 1px 2px rgba(24, 12, 7, 0.45);
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+      border: 1.5px solid rgba(229, 190, 160, 0.38);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.24),
+        0 4px 12px rgba(0, 0, 0, 0.36);
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .mobile-drawer .nav-link:hover {
+      background: linear-gradient(180deg, #986348 0%, #805038 55%, #613D2B 100%);
+      border-color: #D9AE8E;
+      color: #FFF7EE;
+    }
+
+    .mobile-drawer .nav-link:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .mobile-drawer .nav-link-full {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 860px) {
+      .navbar-inner {
+        justify-content: flex-end;
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+    }
+
+    /* UNIFIED MOCHA BUTTON SYSTEM */
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 44px;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 13px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1;
+      text-decoration: none;
+      color: #FFF7EE;
+      text-shadow: 0 1px 2px rgba(24, 12, 7, 0.45);
+      border: 1.5px solid rgba(229, 190, 160, 0.38);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.24),
+        0 6px 16px rgba(0, 0, 0, 0.38);
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.14s ease, background 0.16s ease, filter 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(180deg, #C38D68 0%, #A46A4E 55%, #805039 100%);
+      border-color: rgba(229, 190, 160, 0.44);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.3),
+        0 6px 16px rgba(0, 0, 0, 0.38);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.07);
+      border-color: #E5BEA0;
+    }
+
+    .btn-secondary {
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+    }
+
+    .btn-secondary:hover {
+      background: linear-gradient(180deg, #986348 0%, #805038 55%, #613D2B 100%);
+      border-color: #D9AE8E;
+    }
+
+    .btn-primary:active,
+    .btn-secondary:active {
+      transform: translateY(1px) scale(0.99);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.2),
+        0 2px 6px rgba(0, 0, 0, 0.44);
+    }
+
+    /* 1. HERO CARD */
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      padding: 28px 20px;
+      background: linear-gradient(180deg, rgba(33, 26, 23, 0.78) 0%, rgba(24, 19, 17, 0.98) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 26px;
+      box-shadow:
+        0 20px 44px -16px rgba(0, 0, 0, 0.8),
+        inset 0 1px 0 0 rgba(229, 190, 160, 0.12);
+    }
+
+    @media (min-width: 768px) {
+      .hero-card {
+        padding: 40px 36px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 860px) {
+      .hero-grid {
+        grid-template-columns: auto 1fr;
+        gap: 32px;
+        text-align: start;
+      }
+    }
+
+    .avatar-wrap {
+      width: 124px;
+      height: 124px;
+      margin-inline: auto;
+      border-radius: 28px;
+      padding: 4px;
+      background: linear-gradient(145deg, var(--accent-light), var(--accent));
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55);
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 860px) {
+      .avatar-wrap {
+        width: 136px;
+        height: 136px;
+        margin-inline: 0;
+      }
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 24px;
+      display: block;
+      background-color: var(--bg-card);
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    @media (min-width: 860px) {
+      .hero-content {
+        align-items: flex-start;
+      }
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background-color: rgba(33, 26, 23, 0.92);
+      border: 1px solid var(--border-color);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-light);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent-light);
+      box-shadow: 0 0 8px rgba(229, 190, 160, 0.7);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 640px) {
+      .hero-title {
+        font-size: 40px;
+      }
+    }
+
+    .hero-title-alt {
+      font-weight: 700;
+      color: var(--accent-light);
+    }
+
+    .hero-handle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-light);
+    }
+
+    .hero-bio {
+      margin: 2px 0 0;
+      max-width: 640px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    .hero-actions {
+      margin-top: 8px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-actions {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 640px;
+      }
+    }
+
+    .hero-actions .btn-primary,
+    .hero-actions .btn-secondary {
+      width: 100%;
+      padding-inline: 14px;
+    }
+
+    /* SECTION HEADERS & SHARED CARDS */
+    .section-header {
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .section-eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-light);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 640px) {
+      .section-title {
+        font-size: 30px;
+      }
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 580px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 960px) {
+      .grid-3 {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 16px;
+      }
+    }
+
+    .info-card {
+      padding: 24px;
+      background: linear-gradient(180deg, rgba(33, 26, 23, 0.74) 0%, rgba(24, 19, 17, 0.98) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      box-shadow:
+        0 18px 40px -16px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 0 rgba(229, 190, 160, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.2s ease;
+    }
+
+    .info-card:hover {
+      border-color: rgba(164, 106, 78, 0.55);
+    }
+
+    .info-card-top {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    .card-meta {
+      padding-top: 12px;
+      border-top: 1px solid rgba(61, 44, 36, 0.75);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-light);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* 3. DARTELX SHOWCASE SECTION */
+    .dartelx-shell {
+      padding: 24px;
+      background: linear-gradient(180deg, rgba(33, 26, 23, 0.74) 0%, rgba(24, 19, 17, 0.98) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 26px;
+      box-shadow:
+        0 18px 40px -16px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 0 rgba(229, 190, 160, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .dartelx-shell {
+        padding: 32px;
+      }
+    }
+
+    .dartelx-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @media (min-width: 860px) {
+      .dartelx-header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .dartelx-identity {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .dartelx-identity {
+        flex-direction: row;
+        align-items: center;
+        text-align: start;
+        gap: 20px;
+      }
+    }
+
+    .dartelx-logo-wrap {
+      width: 96px;
+      height: 96px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dartelx-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 22px;
+      display: block;
+    }
+
+    .dartelx-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    @media (min-width: 640px) {
+      .dartelx-title-row {
+        justify-content: flex-start;
+      }
+    }
+
+    .dartelx-name {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-light);
+    }
+
+    .dartelx-desc {
+      margin: 0;
+      max-width: 580px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text-body);
+    }
+
+    .dartelx-cta {
+      width: 100%;
+    }
+
+    @media (min-width: 860px) {
+      .dartelx-cta {
+        width: auto;
+        flex-shrink: 0;
+      }
+    }
+
+    .dartelx-cta .btn-primary {
+      width: 100%;
+    }
+
+    .dartelx-modules {
+      padding-top: 20px;
+      border-top: 1px solid rgba(61, 44, 36, 0.75);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modules-label {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-light);
+    }
+
+    .module-item {
+      padding: 18px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .module-title {
+      margin: 0 0 4px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .module-desc {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    /* 4. COMMANDS DASHBOARD */
+    .dashboard-shell {
+      padding: 20px;
+      background: linear-gradient(180deg, rgba(33, 26, 23, 0.74) 0%, rgba(24, 19, 17, 0.98) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 26px;
+      box-shadow:
+        0 18px 40px -16px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 0 rgba(229, 190, 160, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .dashboard-shell {
+        padding: 28px;
+      }
+    }
+
+    .dashboard-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 1024px) {
+      .dashboard-controls {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .search-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      .search-wrap {
+        max-width: 380px;
+      }
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      transform: translateY(-50%);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    html[dir="rtl"] .search-icon {
+      left: auto;
+      right: 14px;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 46px;
+      padding-inline-start: 42px;
+      padding-inline-end: 14px;
+      background-color: #14100E;
+      border: 1.5px solid var(--border-color);
+      border-radius: 14px;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 14.5px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .search-input::placeholder {
+      color: #82756E;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(164, 106, 78, 0.2);
+    }
+
+    .filter-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      width: 100%;
+    }
+
+    @media (min-width: 640px) {
+      .filter-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .filter-tabs {
+        width: auto;
+        min-width: 540px;
+      }
+    }
+
+    .filter-tab {
+      width: 100%;
+      height: 42px;
+      min-height: 42px;
+      padding: 0 12px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFF7EE;
+      text-shadow: 0 1px 2px rgba(24, 12, 7, 0.45);
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+      border: 1.5px solid rgba(229, 190, 160, 0.36);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.22),
+        0 4px 10px rgba(0, 0, 0, 0.32);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .filter-tab:hover {
+      opacity: 0.96;
+      filter: brightness(1.07);
+      border-color: #D9AE8E;
+    }
+
+    .filter-tab:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .filter-tab.is-active,
+    .filter-tab[aria-pressed="true"] {
+      opacity: 1;
+      filter: brightness(1.08);
+      background: linear-gradient(180deg, #9B6348 0%, #89553C 55%, #70452F 100%);
+      border-color: #F3E5D0;
+      box-shadow:
+        inset 0 0 0 1.5px #F3E5D0,
+        0 8px 20px rgba(164, 106, 78, 0.34);
+    }
+
+    .dashboard-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      padding-inline: 4px;
+    }
+
+    .commands-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .commands-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .cmd-card {
+      padding: 20px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      box-shadow: inset 0 1px 0 rgba(229, 190, 160, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.2s ease;
+    }
+
+    .cmd-card:hover {
+      border-color: #7C5440;
+    }
+
+    .cmd-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cmd-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .cmd-title-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .cmd-slash-row {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .cmd-slash-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+    }
+
+    .cmd-soon-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-light);
+      opacity: 0.85;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .cmd-prefix-sub {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      line-height: 1.25;
+    }
+
+    .cmd-cat-badge {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-light);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cmd-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-body);
+    }
+
+    .cmd-actions {
+      display: flex;
+      width: 100%;
+      padding-top: 2px;
+    }
+
+    .btn-cmd {
+      width: 100%;
+      height: 40px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1;
+      color: #FFF7EE;
+      text-shadow: 0 1px 2px rgba(24, 12, 7, 0.45);
+      background: linear-gradient(180deg, #8A583F 0%, #744832 55%, #573626 100%);
+      border: 1.5px solid rgba(229, 190, 160, 0.34);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 247, 238, 0.24),
+        0 4px 12px rgba(0, 0, 0, 0.34);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn-cmd:hover {
+      background: linear-gradient(180deg, #986348 0%, #805038 55%, #613D2B 100%);
+      border-color: rgba(229, 190, 160, 0.56);
+    }
+
+    .btn-cmd:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .empty-state {
+      padding: 40px 20px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .empty-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .empty-desc {
+      margin: 0;
+      max-width: 400px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* 5. OFFICIAL SOCIAL CARDS */
+    .social-card {
+      padding: 20px;
+      min-height: 132px;
+      background: linear-gradient(180deg, rgba(33, 26, 23, 0.74) 0%, rgba(24, 19, 17, 0.98) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      box-shadow:
+        0 18px 40px -16px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 0 rgba(229, 190, 160, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      text-decoration: none;
+      color: inherit;
+      text-align: start;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.2s ease, transform 0.16s ease;
+    }
+
+    .social-card:hover {
+      border-color: rgba(164, 106, 78, 0.62);
+      transform: translateY(-2px);
+    }
+
+    .social-main {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .social-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .social-handle {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-light);
+      margin-top: 2px;
+    }
+
+    /* FOOTER & TOAST NOTIFICATION */
+    .footer {
+      position: relative;
+      z-index: 10;
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(61, 44, 36, 0.75);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        flex-direction: row;
+        text-align: start;
+      }
+    }
+
+    .toast {
+      position: fixed;
+      bottom: calc(20px + var(--safe-bottom));
+      left: 50%;
+      transform: translate(-50%, 140%);
+      z-index: 120;
+      background: linear-gradient(180deg, #3D291F 0%, #24160F 100%);
+      border: 1.5px solid #4B362C;
+      color: #FFF5E9;
+      padding: 12px 18px;
+      border-radius: 14px;
+      box-shadow:
+        inset 0 1.5px 0 rgba(229, 190, 160, 0.45),
+        0 14px 28px rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 13.5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.22s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.18s ease;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast.is-error {
+      background: linear-gradient(180deg, #5E2B2B 0%, #3A1818 100%);
+      border-color: #824444;
+    }
+
+    .toast.is-visible {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Shared Mocha Gradient Definition -->
+  <svg width="1" height="1" aria-hidden="true" focusable="false" style="position:fixed;left:-9999px;top:-9999px;pointer-events:none;opacity:0;">
+    <defs>
+      <linearGradient id="mochaIconGrad" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+        <stop offset="0%" stop-color="#E5BEA0" />
+        <stop offset="100%" stop-color="#A46A4E" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Subtle Ambient Backdrop -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb-1"></div>
+    <div class="ambient-orb-2"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <nav class="nav-links" id="desktopNav" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link">
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <path d="M12.7 3.3a1.1 1.1 0 0 0-1.4 0l-7.5 6.3a1.1 1.1 0 0 0-.3.8V19a2 2 0 0 0 2 2h4.2v-5.2c0-.7.6-1.3 1.3-1.3h2c.7 0 1.3.6 1.3 1.3V21h4.2a2 2 0 0 0 2-2v-8.6c0-.3-.1-.6-.3-.8l-7.5-6.3z"/>
+          </svg>
+          <span data-i18n="navHome">Home</span>
+        </a>
+
+        <a href="#about" class="nav-link">
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <circle cx="12" cy="8" r="4.2"/>
+            <path d="M4.2 19.6c1.2-3.5 4.2-5.4 7.8-5.4s6.6 1.9 7.8 5.4c.3.8-.3 1.6-1.2 1.6H5.4c-.9 0-1.5-.8-1.2-1.6z"/>
+          </svg>
+          <span data-i18n="navAbout">About</span>
+        </a>
+
+        <a href="#dartelx" class="nav-link">
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2.2c.6 0 1.1.5 1.1 1.1V5h3.4A3.5 3.5 0 0 1 20 8.5v2h.8c.7 0 1.2.5 1.2 1.2v2.6c0 .7-.5 1.2-1.2 1.2H20v1.5a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 4 17v-1.5h-.8c-.7 0-1.2-.5-1.2-1.2v-2.6c0-.7.5-1.2 1.2-1.2H4v-2A3.5 3.5 0 0 1 7.5 5h3.4V3.3c0-.6.5-1.1 1.1-1.1zM9.2 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5.6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM9 15.8c-.5 0-.9.4-.9.9s.4.9.9.9h6c.5 0 .9-.4.9-.9s-.4-.9-.9-.9H9z"/>
+          </svg>
+          <span data-i18n="navDartelx">DartelX</span>
+        </a>
+
+        <a href="#commands" class="nav-link">
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 4h13A3.5 3.5 0 0 1 22 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 16.5v-9A3.5 3.5 0 0 1 5.5 4zm1.4 4.4a1 1 0 0 0 0 1.4l2.2 2.2-2.2 2.2a1 1 0 1 0 1.4 1.4l2.9-2.9a1 1 0 0 0 0-1.4L8.3 8.4a1 1 0 0 0-1.4 0zm5.6 5.6a1 1 0 1 0 0 2h4.2a1 1 0 1 0 0-2h-4.2z"/>
+          </svg>
+          <span data-i18n="navCommands">Commands</span>
+        </a>
+
+        <a href="#socials" class="nav-link">
+          <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <path d="M18 3a3.3 3.3 0 0 0-3.2 4.1l-5.7 3.1a3.3 3.3 0 1 0 0 3.6l5.7 3.1a3.3 3.3 0 1 0 1-1.8l-5.7-3.1c.1-.3.1-.7 0-1l5.7-3.1A3.3 3.3 0 1 0 18 3z"/>
+          </svg>
+          <span data-i18n="navSocials">Socials</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Language Dropdown -->
+        <div class="lang-dropdown-wrap" id="langDropdownWrap">
+          <button
+            id="langBtn"
+            type="button"
+            class="lang-btn"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="langPopover"
+            aria-label="Select Language"
+          >
+            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2.8a9.2 9.2 0 1 0 0 18.4 9.2 9.2 0 0 0 0-18.4zm-1.05 1.85c-1.25 1.35-2.02 3.58-2.22 6.28H4.85a7.35 7.35 0 0 1 6.1-6.28zm2.1 0a7.35 7.35 0 0 1 6.1 6.28h-3.88c-.2-2.7-.97-4.93-2.22-6.28zm-2.22 6.28c.2-2.5.96-4.64 1.17-5.12.21.48.97 2.62 1.17 5.12h-2.34zm-5.98 2.14h3.88c.2 2.7.97 4.93 2.22 6.28a7.35 7.35 0 0 1-6.1-6.28zm5.98 0h2.34c-.2 2.5-.96 4.64-1.17 5.12-.21-.48-.97-2.62-1.17-5.12zm4.44 0h3.88a7.35 7.35 0 0 1-6.1 6.28c1.25-1.35 2.02-3.58 2.22-6.28z"/>
+            </svg>
+            <span id="currentLangText">English</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.4 8.6a1.3 1.3 0 0 1 1.8 0L12 12.4l3.8-3.8a1.3 1.3 0 1 1 1.8 1.8l-4.7 4.7a1.3 1.3 0 0 1-1.8 0l-4.7-4.7a1.3 1.3 0 0 1 0-1.8z"/>
+            </svg>
+          </button>
+
+          <div id="langPopover" class="lang-popover" role="menu" aria-label="Language options">
+            <button type="button" class="lang-option" role="menuitemradio" data-lang="en" aria-checked="true">
+              <span class="lang-option-left">
+                <span aria-hidden="true">🇺🇸</span>
+                <span>English</span>
+              </span>
+              <svg class="lang-check" width="18" height="18" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+                <path d="M19.6 6.4a1.4 1.4 0 0 1 0 2l-9.2 9.2a1.4 1.4 0 0 1-2 0l-4-4a1.4 1.4 0 1 1 2-2l3 3 8.2-8.2a1.4 1.4 0 0 1 2 0z"/>
+              </svg>
+            </button>
+
+            <button type="button" class="lang-option" role="menuitemradio" data-lang="ar" aria-checked="false">
+              <span class="lang-option-left">
+                <span aria-hidden="true">🇸🇦</span>
+                <span>العربية</span>
+              </span>
+              <svg class="lang-check" width="18" height="18" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+                <path d="M19.6 6.4a1.4 1.4 0 0 1 0 2l-9.2 9.2a1.4 1.4 0 0 1-2 0l-4-4a1.4 1.4 0 1 1 2-2l3 3 8.2-8.2a1.4 1.4 0 0 1 2 0z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Toggle Menu"
+        >
+          <svg id="menuBarsIcon" class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="4" y="5.5" width="16" height="2.6" rx="1.3"/>
+            <rect x="4" y="10.7" width="16" height="2.6" rx="1.3"/>
+            <rect x="4" y="15.9" width="16" height="2.6" rx="1.3"/>
+          </svg>
+          <svg id="menuCloseIcon" class="btn-icon hidden" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.4 6.4a1.4 1.4 0 0 1 2 0L12 10l3.6-3.6a1.4 1.4 0 1 1 2 2L14 12l3.6 3.6a1.4 1.4 0 1 1-2 2L12 14l-3.6 3.6a1.4 1.4 0 1 1-2-2L10 12 6.4 8.4a1.4 1.4 0 0 1 0-2z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile Navigation">
+      <a href="#top" class="nav-link">
+        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+          <path d="M12.7 3.3a1.1 1.1 0 0 0-1.4 0l-7.5 6.3a1.1 1.1 0 0 0-.3.8V19a2 2 0 0 0 2 2h4.2v-5.2c0-.7.6-1.3 1.3-1.3h2c.7 0 1.3.6 1.3 1.3V21h4.2a2 2 0 0 0 2-2v-8.6c0-.3-.1-.6-.3-.8l-7.5-6.3z"/>
+        </svg>
+        <span data-i18n="navHome">Home</span>
+      </a>
+
+      <a href="#about" class="nav-link">
+        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+          <circle cx="12" cy="8" r="4.2"/>
+          <path d="M4.2 19.6c1.2-3.5 4.2-5.4 7.8-5.4s6.6 1.9 7.8 5.4c.3.8-.3 1.6-1.2 1.6H5.4c-.9 0-1.5-.8-1.2-1.6z"/>
+        </svg>
+        <span data-i18n="navAbout">About</span>
+      </a>
+
+      <a href="#dartelx" class="nav-link">
+        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2.2c.6 0 1.1.5 1.1 1.1V5h3.4A3.5 3.5 0 0 1 20 8.5v2h.8c.7 0 1.2.5 1.2 1.2v2.6c0 .7-.5 1.2-1.2 1.2H20v1.5a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 4 17v-1.5h-.8c-.7 0-1.2-.5-1.2-1.2v-2.6c0-.7.5-1.2 1.2-1.2H4v-2A3.5 3.5 0 0 1 7.5 5h3.4V3.3c0-.6.5-1.1 1.1-1.1zM9.2 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5.6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM9 15.8c-.5 0-.9.4-.9.9s.4.9.9.9h6c.5 0 .9-.4.9-.9s-.4-.9-.9-.9H9z"/>
+        </svg>
+        <span data-i18n="navDartelx">DartelX</span>
+      </a>
+
+      <a href="#commands" class="nav-link">
+        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 4h13A3.5 3.5 0 0 1 22 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 16.5v-9A3.5 3.5 0 0 1 5.5 4zm1.4 4.4a1 1 0 0 0 0 1.4l2.2 2.2-2.2 2.2a1 1 0 1 0 1.4 1.4l2.9-2.9a1 1 0 0 0 0-1.4L8.3 8.4a1 1 0 0 0-1.4 0zm5.6 5.6a1 1 0 1 0 0 2h4.2a1 1 0 1 0 0-2h-4.2z"/>
+        </svg>
+        <span data-i18n="navCommands">Commands</span>
+      </a>
+
+      <a href="#socials" class="nav-link nav-link-full">
+        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+          <path d="M18 3a3.3 3.3 0 0 0-3.2 4.1l-5.7 3.1a3.3 3.3 0 1 0 0 3.6l5.7 3.1a3.3 3.3 0 1 0 1-1.8l-5.7-3.1c.1-.3.1-.7 0-1l5.7-3.1A3.3 3.3 0 1 0 18 3z"/>
+        </svg>
+        <span data-i18n="navSocials">Socials</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container main-stack">
+
+    <!-- 1. HERO CARD -->
+    <section id="top" class="hero-card section-anchor">
+      <div class="hero-grid">
+        <div class="avatar-wrap">
+          <img
+            src="https://i.ibb.co/Z1f2DvkR/2-E97-EBED-EC03-4-EE2-8-C7-E-32-D7994-DE09-A.png"
+            alt="Eralz (eralz411) Official Profile Picture"
+            width="136"
+            height="136"
+            class="avatar-img"
+            onerror="this.onerror=null;this.src='https://placehold.co/256x256/211A17/E5BEA0?text=Eralz';"
+          />
+        </div>
+
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroRole">Discord Bot Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroTitle">Eralz</span>
+            <span class="hero-title-alt" data-i18n="heroAltName">(إيرالز)</span>
+          </h1>
+
+          <div class="hero-handle mono" dir="ltr">
+            <span>@eralz411</span>
+            <span>•</span>
+            <span>BDScript 2 / BDFD</span>
+          </div>
+
+          <p class="hero-bio" data-i18n="heroIntro">
+            Specializing in BDScript 2 and Bot Designer for Discord (BDFD), building structured, reliable, and responsive Discord bots led by DartelX.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://discord.com/oauth2/authorize?client_id=1576332471547592774&scope=bot%20applications.commands&permissions=8866461766385663"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 4.5c.8 0 1.5.7 1.5 1.5v4.5H18c.8 0 1.5.7 1.5 1.5s-.7 1.5-1.5 1.5h-4.5V18c0 .8-.7 1.5-1.5 1.5s-1.5-.7-1.5-1.5v-4.5H6c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5h4.5V6c0-.8.7-1.5 1.5-1.5z"/>
+              </svg>
+              <span data-i18n="btnInviteDartelx">Invite DartelX</span>
+            </a>
+
+            <a href="#dartelx" class="btn-secondary">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M10.8 3.5a7.3 7.3 0 1 0 4.6 13l3.4 3.4a1.4 1.4 0 0 0 2-2l-3.4-3.4a7.3 7.3 0 0 0-6.6-11zm-4.5 7.3a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0z"/>
+              </svg>
+              <span data-i18n="btnExploreDartelx">Explore DartelX</span>
+            </a>
+
+            <button id="copyUsernameHeroBtn" type="button" class="btn-secondary">
+              <span id="copyUsernameHeroIcon" style="display:inline-flex;">
+                <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <rect x="8.5" y="8.5" width="11.5" height="12.5" rx="2.6"/>
+                  <path d="M5.5 15.5H5a2.5 2.5 0 0 1-2.5-2.5V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5v.5h-2.3V5a.3.3 0 0 0-.3-.3H5a.3.3 0 0 0-.3.3v8a.3.3 0 0 0 .3.3h.5v2.2z"/>
+                </svg>
+              </span>
+              <span data-i18n="btnCopyUsername">Copy Username</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section-anchor">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="aboutEyebrow">Developer Profile</span>
+        <h2 class="section-title" data-i18n="aboutHeading">About Eralz</h2>
+      </div>
+
+      <div class="grid-2">
+        <article class="info-card">
+          <div class="info-card-top">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 4h13A3.5 3.5 0 0 1 22 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 16.5v-9A3.5 3.5 0 0 1 5.5 4zm1.4 4.4a1 1 0 0 0 0 1.4l2.2 2.2-2.2 2.2a1 1 0 1 0 1.4 1.4l2.9-2.9a1 1 0 0 0 0-1.4L8.3 8.4a1 1 0 0 0-1.4 0zm5.6 5.6a1 1 0 1 0 0 2h4.2a1 1 0 1 0 0-2h-4.2z"/>
+            </svg>
+            <h3 class="card-title" data-i18n="aboutCard1Title">BDScript 2 & BDFD Engineering</h3>
+            <p class="card-desc" data-i18n="aboutCard1Body">
+              Focused on crafting clean command logic, modular server utilities, and predictable user interactions inside Bot Designer for Discord (BDFD) using BDScript 2. Every module is designed for clarity, minimal clutter, and straightforward server administration.
+            </p>
+          </div>
+          <div class="card-meta mono" dir="ltr">
+            <span>BDScript 2</span>
+            <span>•</span>
+            <span>Bot Designer for Discord</span>
+            <span>•</span>
+            <span>eralz411</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-top">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+              <path d="M10.75 1.85C11.2 1.75 12.8 1.75 13.25 1.85L13.92 4.72C14.62 4.91 15.28 5.23 15.86 5.65L18.42 4.25C18.88 4.5 19.5 5.12 19.75 5.58L18.35 8.14C18.77 8.72 19.09 9.38 19.28 10.08L22.15 10.75C22.25 11.2 22.25 12.8 22.15 13.25L19.28 13.92C19.09 14.62 18.77 15.28 18.35 15.86L19.75 18.42C19.5 18.88 18.88 19.5 18.42 19.75L15.86 18.35C15.28 18.77 14.62 19.09 13.92 19.28L13.25 22.15C12.8 22.25 11.2 22.25 10.75 22.15L10.08 19.28C9.38 19.09 8.72 18.77 8.14 18.35L5.58 19.75C5.12 19.5 4.5 18.88 4.25 18.42L5.65 15.86C5.23 15.28 4.91 14.62 4.72 13.92L1.85 13.25C1.75 12.8 1.75 11.2 1.85 10.75L4.72 10.08C4.91 9.38 5.23 8.72 5.65 8.14L4.25 5.58C4.5 5.12 5.12 4.5 5.58 4.25L8.14 5.65C8.72 5.23 9.38 4.91 10.08 4.72L10.75 1.85ZM12 8.7A3.3 3.3 0 1 0 12 15.3A3.3 3.3 0 1 0 12 8.7Z"/>
+            </svg>
+            <h3 class="card-title" data-i18n="aboutCard2Title">Structured Workflows</h3>
+            <p class="card-desc" data-i18n="aboutCard2Body">
+              Prioritizing intuitive command syntax, transparent permission boundaries, and bilingual English & Arabic accessibility for Discord communities.
+            </p>
+          </div>
+          <div class="card-meta mono" data-i18n="aboutCard2Footer">
+            Prefix-first • Bilingual Ready
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. DARTELX SHOWCASE SECTION -->
+    <section id="dartelx" class="section-anchor">
+      <div class="dartelx-shell">
+        <div class="dartelx-header">
+          <div class="dartelx-identity">
+            <div class="dartelx-logo-wrap">
+              <img
+                src="https://i.ibb.co/LzLWvfTr/C9-E2-F676-69-A7-4-C60-8-CCE-A18-B125-BF4-E1.png"
+                alt="Official DartelX Logo"
+                width="96"
+                height="96"
+                class="dartelx-logo-img"
+                onerror="this.onerror=null;this.src='https://placehold.co/240x240/181311/E5BEA0?text=DX';"
+              />
+            </div>
+
+            <div>
+              <div class="dartelx-title-row">
+                <h2 class="dartelx-name">DartelX</h2>
+                <span class="badge-pill mono" data-i18n="prefixBadge">Prefix: !</span>
+              </div>
+              <p class="dartelx-desc" data-i18n="dartelxDesc">
+                DartelX is Eralz’s primary Discord bot project, built with BDScript 2 to equip communities with essential moderation tools, server utilities, and member leveling.
+              </p>
+            </div>
+          </div>
+
+          <div class="dartelx-cta">
+            <a
+              href="https://discord.com/oauth2/authorize?client_id=1576332471547592774&scope=bot%20applications.commands&permissions=8866461766385663"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 4.5c.8 0 1.5.7 1.5 1.5v4.5H18c.8 0 1.5.7 1.5 1.5s-.7 1.5-1.5 1.5h-4.5V18c0 .8-.7 1.5-1.5 1.5s-1.5-.7-1.5-1.5v-4.5H6c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5h4.5V6c0-.8.7-1.5 1.5-1.5z"/>
+              </svg>
+              <span data-i18n="btnInviteDartelx">Invite DartelX</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dartelx-modules">
+          <h3 class="modules-label mono" data-i18n="dartelxAreasHeading">Core Development Areas</h3>
+
+          <div class="grid-2">
+            <div class="module-item">
+              <svg class="feature-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="16" width="5" height="5" rx="1.2" fill="url(#mochaIconGrad)"/>
+                <rect x="9.5" y="13.5" width="5" height="7.5" rx="1.2" fill="url(#mochaIconGrad)"/>
+                <rect x="16" y="11" width="5" height="10" rx="1.2" fill="url(#mochaIconGrad)"/>
+                <path d="M3.8 11.8 9 6.6 12.5 8.9 19.6 2.8 M15.3 2.8H19.6V7.1" stroke="url(#mochaIconGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <h4 class="module-title" data-i18n="areaLvlTitle">Leveling</h4>
+                <p class="module-desc" data-i18n="areaLvlDesc">Activity progression tracking with member level and experience lookup.</p>
+              </div>
+            </div>
+
+            <div class="module-item">
+              <svg class="feature-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="2"/>
+                <rect x="13" y="3" width="8" height="8" rx="2"/>
+                <rect x="3" y="13" width="8" height="8" rx="2"/>
+                <rect x="13" y="13" width="8" height="8" rx="2"/>
+              </svg>
+              <div>
+                <h4 class="module-title" data-i18n="areaSysTitle">Modular Architecture</h4>
+                <p class="module-desc" data-i18n="areaSysDesc">Expandable BDScript 2 foundation prepared for structured logging and server modules.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE COMMANDS DASHBOARD -->
+    <section id="commands" class="section-anchor">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="cmdEyebrow">Public Documentation</span>
+        <h2 class="section-title" data-i18n="cmdHeading">DartelX Commands</h2>
+        <p class="section-sub" data-i18n="cmdSubheading">
+          Browse prefix (!) and slash (/) commands, filter by category, and copy available commands directly.
+        </p>
+      </div>
+
+      <div class="dashboard-shell">
+        <div class="dashboard-controls">
+          <div class="search-wrap">
+            <span class="search-icon">
+              <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M10.8 3.5a7.3 7.3 0 1 0 4.6 13l3.4 3.4a1.4 1.4 0 0 0 2-2l-3.4-3.4a7.3 7.3 0 0 0-6.6-11zm-4.5 7.3a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0z"/>
+              </svg>
+            </span>
+            <input
+              id="commandSearchInput"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              class="search-input"
+              placeholder="Search commands by name or description..."
+              aria-label="Search DartelX commands"
+            />
+          </div>
+
+          <div id="categoryTabs" class="filter-tabs" role="tablist" aria-label="Command Categories">
+            <button type="button" data-category="all" class="filter-tab is-active" role="tab" aria-selected="true" aria-pressed="true">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="2"/>
+                <rect x="13" y="3" width="8" height="8" rx="2"/>
+                <rect x="3" y="13" width="8" height="8" rx="2"/>
+                <rect x="13" y="13" width="8" height="8" rx="2"/>
+              </svg>
+              <span data-i18n="catAll">All</span>
+            </button>
+
+            <button type="button" data-category="moderation" class="filter-tab" role="tab" aria-selected="false" aria-pressed="false">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.6 2.8a1.4 1.4 0 0 0-1.2 0l-6.5 3A1.5 1.5 0 0 0 4 7.2v4.6c0 5.1 3.3 8.7 7.6 10 .3.1.5.1.8 0 4.3-1.3 7.6-4.9 7.6-10V7.2a1.5 1.5 0 0 0-.9-1.4l-6.5-3zm3.6 7.5a1.1 1.1 0 0 0-1.6-1.6l-3.4 3.4-1.4-1.4a1.1 1.1 0 0 0-1.6 1.6l2.2 2.2c.4.4 1.2.4 1.6 0l4.2-4.2z"/>
+              </svg>
+              <span data-i18n="catModeration">Moderation</span>
+            </button>
+
+            <button type="button" data-category="utilities" class="filter-tab" role="tab" aria-selected="false" aria-pressed="false">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 4A2.5 2.5 0 0 0 7 6.5V8H5.5A3.5 3.5 0 0 0 2 11.5v5A3.5 3.5 0 0 0 5.5 20h13a3.5 3.5 0 0 0 3.5-3.5v-5A3.5 3.5 0 0 0 18.5 8H17V6.5A2.5 2.5 0 0 0 14.5 4h-5zm5.5 4V6.5c0-.3-.2-.5-.5-.5h-5c-.3 0-.5.2-.5.5V8h6zM4 12.2h6.8v1.3c0 .7.5 1.2 1.2 1.2s1.2-.5 1.2-1.2v-1.3H20v1.8h-6.8v.2a2.5 2.5 0 0 1-2.4 0v-.2H4v-1.8z"/>
+              </svg>
+              <span data-i18n="catUtilities">Utilities</span>
+            </button>
+
+            <button type="button" data-category="leveling" class="filter-tab" role="tab" aria-selected="false" aria-pressed="false">
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="16" width="5" height="5" rx="1.2" fill="currentColor"/>
+                <rect x="9.5" y="13.5" width="5" height="7.5" rx="1.2" fill="currentColor"/>
+                <rect x="16" y="11" width="5" height="10" rx="1.2" fill="currentColor"/>
+                <path d="M3.8 11.8 9 6.6 12.5 8.9 19.6 2.8 M15.3 2.8H19.6V7.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span data-i18n="catLeveling">Leveling</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="dashboard-meta">
+          <span id="commandCountLabel">Showing 13 commands</span>
+          <span class="mono" style="color:var(--accent-light);" data-i18n="prefixBadge">Prefix: !</span>
+        </div>
+
+        <div id="commandsGrid" class="commands-grid"></div>
+
+        <div id="emptyCommandsState" class="empty-state hidden">
+          <svg class="feature-icon" width="32" height="32" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M10.8 3.5a7.3 7.3 0 1 0 4.6 13l3.4 3.4a1.4 1.4 0 0 0 2-2l-3.4-3.4a7.3 7.3 0 0 0-6.6-11zm-4.5 7.3a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0z"/>
+          </svg>
+          <h3 class="empty-title" data-i18n="emptyTitle">No matching commands found</h3>
+          <p class="empty-desc" data-i18n="emptyDesc">
+            Try searching with a different keyword or reset the active category filter.
+          </p>
+          <button id="resetFiltersBtn" type="button" class="btn-primary" style="max-width:210px;width:100%;">
+            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 4.5a7.5 7.5 0 1 1-7.2 5.4 1.3 1.3 0 0 1 2.5.7A4.9 4.9 0 1 0 12 7.1H9.6l1.3 1.3a1.3 1.3 0 0 1-1.8 1.8L5.6 6.7a1.3 1.3 0 0 1 0-1.8l3.5-3.5a1.3 1.3 0 0 1 1.8 1.8L9.6 4.5H12z"/>
+            </svg>
+            <span data-i18n="btnResetFilters">Reset Filters</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OFFICIAL SOCIAL ACCOUNTS -->
+    <section id="socials" class="section-anchor">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="socialsEyebrow">Verified Links</span>
+        <h2 class="section-title" data-i18n="socialsHeading">Official Social Accounts</h2>
+      </div>
+
+      <div class="grid-3">
+        <a href="https://github.com/eralz411" target="_blank" rel="noopener noreferrer" class="social-card">
+          <div class="social-main">
+            <svg class="social-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.24C22 6.58 17.52 2 12 2z"/>
+            </svg>
+            <svg class="nav-icon rtl-flip" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path d="M14.2 4.5a1.3 1.3 0 0 0 0 2.6h1.9l-6.4 6.4a1.3 1.3 0 1 0 1.8 1.8l6.4-6.4v1.9a1.3 1.3 0 1 0 2.6 0V5.8c0-.7-.6-1.3-1.3-1.3h-5z"/>
+              <path d="M6.5 6.5A2.5 2.5 0 0 0 4 9v8.5A2.5 2.5 0 0 0 6.5 20H15a2.5 2.5 0 0 0 2.5-2.5v-3.2a1.3 1.3 0 1 0-2.6 0v3.1H6.6V9.1h3.1a1.3 1.3 0 1 0 0-2.6H6.5z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="social-title">GitHub</div>
+            <div class="social-handle mono" dir="ltr">@eralz411</div>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/@eralz411" target="_blank" rel="noopener noreferrer" class="social-card">
+          <div class="social-main">
+            <svg class="social-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95C2 8.91 2 12 2 12s0 3.09.42 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95C22 15.09 22 12 22 12s0-3.09-.42-4.81zM10 15.05V8.95L15.27 12 10 15.05z"/>
+            </svg>
+            <svg class="nav-icon rtl-flip" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path d="M14.2 4.5a1.3 1.3 0 0 0 0 2.6h1.9l-6.4 6.4a1.3 1.3 0 1 0 1.8 1.8l6.4-6.4v1.9a1.3 1.3 0 1 0 2.6 0V5.8c0-.7-.6-1.3-1.3-1.3h-5z"/>
+              <path d="M6.5 6.5A2.5 2.5 0 0 0 4 9v8.5A2.5 2.5 0 0 0 6.5 20H15a2.5 2.5 0 0 0 2.5-2.5v-3.2a1.3 1.3 0 1 0-2.6 0v3.1H6.6V9.1h3.1a1.3 1.3 0 1 0 0-2.6H6.5z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="social-title">YouTube</div>
+            <div class="social-handle mono" dir="ltr">@eralz411</div>
+          </div>
+        </a>
+
+        <a href="https://www.tiktok.com/@eralz411" target="_blank" rel="noopener noreferrer" class="social-card">
+          <div class="social-main">
+            <svg class="social-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/>
+            </svg>
+            <svg class="nav-icon rtl-flip" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path d="M14.2 4.5a1.3 1.3 0 0 0 0 2.6h1.9l-6.4 6.4a1.3 1.3 0 1 0 1.8 1.8l6.4-6.4v1.9a1.3 1.3 0 1 0 2.6 0V5.8c0-.7-.6-1.3-1.3-1.3h-5z"/>
+              <path d="M6.5 6.5A2.5 2.5 0 0 0 4 9v8.5A2.5 2.5 0 0 0 6.5 20H15a2.5 2.5 0 0 0 2.5-2.5v-3.2a1.3 1.3 0 1 0-2.6 0v3.1H6.6V9.1h3.1a1.3 1.3 0 1 0 0-2.6H6.5z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="social-title">TikTok</div>
+            <div class="social-handle mono" dir="ltr">@eralz411</div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/eralz411/" target="_blank" rel="noopener noreferrer" class="social-card">
+          <div class="social-main">
+            <svg class="social-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 2.5h9A5 5 0 0 1 21.5 7.5v9a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.7 7.5v9a2.8 2.8 0 0 0 2.8 2.8h9a2.8 2.8 0 0 0 2.8-2.8v-9a2.8 2.8 0 0 0-2.8-2.8h-9zM12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 2.2a2.6 2.6 0 1 1 0 5.2 2.6 2.6 0 0 1 0-5.2zm5.1-3.6a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/>
+            </svg>
+            <svg class="nav-icon rtl-flip" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path d="M14.2 4.5a1.3 1.3 0 0 0 0 2.6h1.9l-6.4 6.4a1.3 1.3 0 1 0 1.8 1.8l6.4-6.4v1.9a1.3 1.3 0 1 0 2.6 0V5.8c0-.7-.6-1.3-1.3-1.3h-5z"/>
+              <path d="M6.5 6.5A2.5 2.5 0 0 0 4 9v8.5A2.5 2.5 0 0 0 6.5 20H15a2.5 2.5 0 0 0 2.5-2.5v-3.2a1.3 1.3 0 1 0-2.6 0v3.1H6.6V9.1h3.1a1.3 1.3 0 1 0 0-2.6H6.5z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="social-title">Instagram</div>
+            <div class="social-handle mono" dir="ltr">@eralz411</div>
+          </div>
+        </a>
+
+        <button id="copyDiscordCardBtn" type="button" class="social-card" aria-label="Copy Discord username eralz411">
+          <div class="social-main">
+            <svg class="social-icon" width="30" height="30" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M19.73 4.87A18.2 18.2 0 0 0 15.25 3.5c-.2.35-.42.81-.57 1.18a16.8 16.8 0 0 0-5.36 0A12.2 12.2 0 0 0 8.75 3.5a18.2 18.2 0 0 0-4.48 1.37C1.44 9.08.67 13.18 1.05 17.22a18.4 18.4 0 0 0 5.5 2.78c.44-.6.84-1.24 1.18-1.91-.65-.24-1.27-.54-1.86-.89.16-.11.31-.23.46-.35 3.58 1.65 7.47 1.65 11.01 0 .15.12.3.24.46.35-.59.35-1.21.65-1.86.89.34.67.74 1.31 1.18 1.91a18.4 18.4 0 0 0 5.5-2.78c.45-4.68-.76-8.74-2.89-12.35zM8.55 14.74c-1.08 0-1.96-.99-1.96-2.2s.87-2.2 1.96-2.2c1.1 0 1.98.99 1.96 2.2 0 1.21-.87 2.2-1.96 2.2zm6.9 0c-1.08 0-1.96-.99-1.96-2.2s.87-2.2 1.96-2.2c1.1 0 1.98.99 1.96 2.2 0 1.21-.86 2.2-1.96 2.2z"/>
+            </svg>
+            <span id="copyDiscordCardIcon" style="display:inline-flex;">
+              <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="url(#mochaIconGrad)" aria-hidden="true">
+                <rect x="8.5" y="8.5" width="11.5" height="12.5" rx="2.6"/>
+                <path d="M5.5 15.5H5a2.5 2.5 0 0 1-2.5-2.5V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5v.5h-2.3V5a.3.3 0 0 0-.3-.3H5a.3.3 0 0 0-.3.3v8a.3.3 0 0 0 .3.3h.5v2.2z"/>
+              </svg>
+            </span>
+          </div>
+          <div>
+            <div class="social-title">Discord</div>
+            <div class="social-handle mono" dir="ltr">eralz411</div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimalist Identity Footer -->
+  <footer class="container footer">
+    <div class="footer-inner">
+      <div>
+        <strong style="color:#FFFFFF;" data-i18n="footerIdentity">Eralz (إيرالز) • eralz411</strong>
+        <span style="margin-inline:8px;">|</span>
+        <span data-i18n="footerProject">Creator of DartelX</span>
+      </div>
+      <div class="mono" dir="ltr">https://eralz411.github.io/</div>
+    </div>
+  </footer>
+
+  <!-- Toast Feedback -->
+  <div id="mochaToast" class="toast" role="status" aria-live="polite">
+    <span id="mochaToastIcon" style="display:inline-flex;"></span>
+    <span id="mochaToastText">Copied to clipboard</span>
+  </div>
+
+  <!-- APPLICATION LOGIC -->
+  <script>
+    (function () {
+      'use strict';
+
+      let memoryLang = 'en';
+
+      function getSavedLanguage() {
+        try {
+          const stored = window.localStorage.getItem('eralz_portfolio_lang');
+          if (stored === 'ar' || stored === 'en') return stored;
+        } catch (e) {}
+        return memoryLang;
+      }
+
+      function saveLanguage(lang) {
+        memoryLang = lang;
+        try {
+          window.localStorage.setItem('eralz_portfolio_lang', lang);
+        } catch (e) {}
+      }
+
+      /* Finalized Mocha Gradient SVG Icons */
+      const MOCHA_ICONS = {
+        ban: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="7" cy="7" r="3.5" fill="${fill}"/>
+            <path d="M1 19v-1a6 6 0 0 1 12 0v1a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 1 19Z" fill="${fill}"/>
+            <g fill="none" stroke="${fill}" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="19" cy="12" r="4"/>
+              <path d="M16.17 9.17L21.83 14.83"/>
+            </g>
+          </svg>`,
+        kick: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="7" cy="7" r="3.5" fill="${fill}"/>
+            <path d="M1 19v-1a6 6 0 0 1 12 0v1a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 1 19Z" fill="${fill}"/>
+            <path d="M15.5 12H22.5" fill="none" stroke="${fill}" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>`,
+        welcome: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="7" cy="7" r="3.5" fill="${fill}"/>
+            <path d="M1 19v-1a6 6 0 0 1 12 0v1a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 1 19Z" fill="${fill}"/>
+            <path d="M15.5 12H22.5 M19 8.5V15.5" fill="none" stroke="${fill}" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>`,
+        prevent: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" aria-hidden="true">
+            <g fill="none" stroke="${fill}" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="8.5"/>
+              <path d="M5.99 5.99L18.01 18.01"/>
+            </g>
+          </svg>`,
+        timeout: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M12 2.8a9.2 9.2 0 1 0 0 18.4 9.2 9.2 0 0 0 0-18.4zm1.15 4.4a1.15 1.15 0 1 0-2.3 0v5.1c0 .4.2.78.52 1l3.1 2.05a1.15 1.15 0 1 0 1.28-1.9l-2.6-1.72V7.2z"/>
+          </svg>`,
+        clear: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">
+            <path d="M17.8 2.9a1.45 1.45 0 0 1 2.05 2.05l-5.3 5.3-2.05-2.05 5.3-5.3z"/>
+            <path d="M9.6 9.3c.7-.7 1.85-.7 2.55 0l2.55 2.55c.7.7.7 1.85 0 2.55l-.95.95-5.1-5.1.95-.95z"/>
+            <path d="M7.35 11.75l4.9 4.9-3.55 3.55c-.75.75-1.85.95-2.8.5l-.85-.4 1.35-1.35a.85.85 0 0 0-1.2-1.2L3.85 19.1l-.4-.85c-.45-.95-.25-2.05.5-2.8l3.4-3.7z"/>
+          </svg>`,
+        lock: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M12 3.2A4 4 0 0 0 8 7.2v3H7.7a3.2 3.2 0 0 0-3.2 3.2v4.9a3.2 3.2 0 0 0 3.2 3.2h8.6a3.2 3.2 0 0 0 3.2-3.2v-4.9a3.2 3.2 0 0 0-3.2-3.2H16v-3a4 4 0 0 0-4-4zm1.8 7v-3a1.8 1.8 0 1 0-3.6 0v3h3.6zM12 13.5a1.5 1.5 0 0 0-.85 2.74v1.46a.85.85 0 1 0 1.7 0v-1.46A1.5 1.5 0 0 0 12 13.5z"/>
+          </svg>`,
+        unlock: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M11.2 3.2a4 4 0 0 0-4 4v3h-.5a3.2 3.2 0 0 0-3.2 3.2v4.9a3.2 3.2 0 0 0 3.2 3.2h8.6a3.2 3.2 0 0 0 3.2-3.2v-4.9a3.2 3.2 0 0 0-3.2-3.2H9.4v-3a1.8 1.8 0 1 1 3.6 0 1.1 1.1 0 1 0 2.2 0 4 4 0 0 0-4-4zM12 13.5a1.5 1.5 0 0 0-.85 2.74v1.46a.85.85 0 1 0 1.7 0v-1.46A1.5 1.5 0 0 0 12 13.5z"/>
+          </svg>`,
+        slowmode: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M6.5 3h11a1.3 1.3 0 1 1 0 2.6h-.4v1.1c0 1.6-.75 3.1-2.05 4.05L13.4 12l1.65 1.25c1.3.95 2.05 2.45 2.05 4.05v1.1h.4a1.3 1.3 0 1 1 0 2.6h-11a1.3 1.3 0 1 1 0-2.6h.4v-1.1c0-1.6.75-3.1 2.05-4.05L10.6 12l-1.65-1.25C7.65 9.8 6.9 8.3 6.9 6.7V5.6h-.4a1.3 1.3 0 1 1 0-2.6zm2.6 2.6v1.1c0 .9.42 1.72 1.14 2.25L12 10.25l1.76-1.3c.72-.53 1.14-1.35 1.14-2.25V5.6H9.1z"/>
+          </svg>`,
+        avatar: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M7.7 3.5h8.6a4.2 4.2 0 0 1 4.2 4.2v8.6a4.2 4.2 0 0 1-4.2 4.2H7.7a4.2 4.2 0 0 1-4.2-4.2V7.7a4.2 4.2 0 0 1 4.2-4.2zM12 6.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zm-5.2 10.6c.8-2.3 2.75-3.5 5.2-3.5s4.4 1.2 5.2 3.5H6.8z"/>
+          </svg>`,
+        help: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M12 2.8a9.2 9.2 0 1 0 0 18.4 9.2 9.2 0 0 0 0-18.4zm-2.75 6.95a3.05 3.05 0 0 1 5.9.82c0 1.6-1.35 2.28-1.98 2.76-.2.15-.3.36-.3.62a1.02 1.02 0 1 1-2.04 0c0-.92.46-1.6 1.14-2.08.58-.42.94-.72.94-1.3a1.02 1.02 0 0 0-2.02-.2 1.02 1.02 0 0 1-1.64-.62zM12 15.75a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/>
+          </svg>`,
+        globe: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M12 2.8a9.2 9.2 0 1 0 0 18.4 9.2 9.2 0 0 0 0-18.4zm-1.05 1.85c-1.25 1.35-2.02 3.58-2.22 6.28H4.85a7.35 7.35 0 0 1 6.1-6.28zm2.1 0a7.35 7.35 0 0 1 6.1 6.28h-3.88c-.2-2.7-.97-4.93-2.22-6.28zm-2.22 6.28c.2-2.5.96-4.64 1.17-5.12.21.48.97 2.62 1.17 5.12h-2.34zm-5.98 2.14h3.88c.2 2.7.97 4.93 2.22 6.28a7.35 7.35 0 0 1-6.1-6.28zm5.98 0h2.34c-.2 2.5-.96 4.64-1.17 5.12-.21-.48-.97-2.62-1.17-5.12zm4.44 0h3.88a7.35 7.35 0 0 1-6.1 6.28c1.25-1.35 2.02-3.58 2.22-6.28z"/>
+          </svg>`,
+        rank: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M12 2.5a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm.46 3.12a.52.52 0 0 0-.92 0l-.78 1.58-1.75.25a.52.52 0 0 0-.29.89l1.27 1.23-.3 1.74a.52.52 0 0 0 .75.55L12 11.04l1.56.82a.52.52 0 0 0 .75-.55l-.3-1.74 1.27-1.23a.52.52 0 0 0-.29-.89l-1.75-.25-.78-1.58z"/>
+            <path d="M7.7 14.8v5.8a.78.78 0 0 0 1.2.66L12 19.25l3.1 2.01a.78.78 0 0 0 1.2-.66v-5.8a7.85 7.85 0 0 1-8.6 0z"/>
+          </svg>`,
+        top: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+            <path d="M7 3.5h10a1 1 0 0 1 1 1v.7h1.4A2.1 2.1 0 0 1 21.5 7.3v.9a3.8 3.8 0 0 1-3.65 3.8c-.75 1.65-2.3 2.75-4.35 2.95v2.95h1.7a1.3 1.3 0 0 1 1.3 1.3v.8a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-.8a1.3 1.3 0 0 1 1.3-1.3h1.7v-2.95c-2.05-.2-3.6-1.3-4.35-2.95A3.8 3.8 0 0 1 2.5 8.2v-.9a2.1 2.1 0 0 1 2.1-2.1H6v-.7a1 1 0 0 1 1-1zM6 7.1H4.6a.2.2 0 0 0-.2.2v.9a1.9 1.9 0 0 0 1.72 1.89A6.4 6.4 0 0 1 6 8.7V7.1zm12 0v1.6c0 .48-.04.95-.12 1.39A1.9 1.9 0 0 0 19.6 8.2v-.9a.2.2 0 0 0-.2-.2H18z"/>
+          </svg>`,
+        ping: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">
+            <rect x="3" y="16" width="3.5" height="5" rx="1.15"/>
+            <rect x="7.8" y="12" width="3.5" height="9" rx="1.15"/>
+            <rect x="12.6" y="8" width="3.5" height="13" rx="1.15"/>
+            <rect x="17.4" y="3" width="3.5" height="18" rx="1.15"/>
+          </svg>`,
+        copy: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">
+            <rect x="8.5" y="8.5" width="11.5" height="12.5" rx="2.6"/>
+            <path d="M5.5 15.5H5a2.5 2.5 0 0 1-2.5-2.5V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5v.5h-2.3V5a.3.3 0 0 0-.3-.3H5a.3.3 0 0 0-.3.3v8a.3.3 0 0 0 .3.3h.5v2.2z"/>
+          </svg>`,
+        check: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">
+            <path d="M19.6 6.4a1.4 1.4 0 0 1 0 2l-9.2 9.2a1.4 1.4 0 0 1-2 0l-4-4a1.4 1.4 0 1 1 2-2l3 3 8.2-8.2a1.4 1.4 0 0 1 2 0z"/>
+          </svg>`,
+        error: (fill, cls, px) => `
+          <svg class="${cls}" width="${px}" height="${px}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">
+            <path d="M6.4 6.4a1.4 1.4 0 0 1 2 0L12 10l3.6-3.6a1.4 1.4 0 1 1 2 2L14 12l3.6 3.6a1.4 1.4 0 1 1-2 2L12 14l-3.6 3.6a1.4 1.4 0 1 1-2-2L10 12 6.4 8.4a1.4 1.4 0 0 1 0-2z"/>
+          </svg>`
+      };
+
+      function getIconSVG(name, variant = 'button') {
+        const renderer = MOCHA_ICONS[name] || MOCHA_ICONS.help;
+        if (variant === 'command') {
+          return renderer('url(#mochaIconGrad)', 'cmd-icon', 26);
+        }
+        return renderer('currentColor', 'btn-icon', 20);
+      }
+
+      /* DartelX Commands Catalog */
+      const DARTELX_COMMANDS = [
+        {
+          id: 'ban',
+          name: 'ban',
+          prefix: '!ban',
+          slash: '/ban',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'moderation',
+          icon: 'ban',
+          description: { en: 'Ban a member.', ar: 'حظر عضو من السيرفر.' }
+        },
+        {
+          id: 'kick',
+          name: 'kick',
+          prefix: '!kick',
+          slash: '/kick',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'moderation',
+          icon: 'kick',
+          description: { en: 'Remove a member from the server.', ar: 'طرد عضو من السيرفر.' }
+        },
+        {
+          id: 'timeout',
+          name: 'timeout',
+          prefix: '!timeout',
+          slash: '/timeout',
+          prefixImplemented: true,
+          slashImplemented: false,
+          category: 'moderation',
+          icon: 'timeout',
+          description: { en: 'Temporarily restrict a member.', ar: 'تقييد عضو مؤقتاً.' }
+        },
+        {
+          id: 'clear',
+          name: 'clear',
+          prefix: '!clear',
+          slash: '/clear',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'moderation',
+          icon: 'clear',
+          description: { en: 'Clear messages.', ar: 'مسح الرسائل.' }
+        },
+        {
+          id: 'lock',
+          name: 'lock',
+          prefix: '!lock',
+          slash: '/lock',
+          prefixImplemented: true,
+          slashImplemented: false,
+          category: 'moderation',
+          icon: 'lock',
+          description: { en: 'Lock a channel.', ar: 'قفل القناة.' }
+        },
+        {
+          id: 'unlock',
+          name: 'unlock',
+          prefix: '!unlock',
+          slash: '/unlock',
+          prefixImplemented: true,
+          slashImplemented: false,
+          category: 'moderation',
+          icon: 'unlock',
+          description: { en: 'Unlock a channel.', ar: 'فتح القناة.' }
+        },
+        {
+          id: 'slowmode',
+          name: 'slowmode',
+          prefix: '!slowmode',
+          slash: '/slowmode',
+          prefixImplemented: true,
+          slashImplemented: false,
+          category: 'moderation',
+          icon: 'slowmode',
+          description: { en: 'Configure channel slow mode.', ar: 'ضبط الوضع البطيء للقناة.' }
+        },
+        {
+          id: 'ping',
+          name: 'ping',
+          prefix: '!ping',
+          slash: '/ping',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'utilities',
+          icon: 'ping',
+          description: { en: 'Check the bot’s response latency.', ar: 'قياس زمن استجابة البوت.' }
+        },
+        {
+          id: 'avatar',
+          name: 'avatar',
+          prefix: '!avatar',
+          slash: '/avatar',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'utilities',
+          icon: 'avatar',
+          description: { en: 'Display a user’s avatar.', ar: 'عرض الصورة الشخصية للمستخدم.' }
+        },
+        {
+          id: 'help',
+          name: 'help',
+          prefix: '!help',
+          slash: '/help',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'utilities',
+          icon: 'help',
+          description: { en: 'Display available commands.', ar: 'عرض الأوامر المتاحة.' }
+        },
+        {
+          id: 'lang',
+          name: 'lang',
+          prefix: '!lang',
+          slash: '/lang',
+          prefixImplemented: true,
+          slashImplemented: false,
+          category: 'utilities',
+          icon: 'globe',
+          description: { en: 'Change the bot language.', ar: 'تغيير لغة البوت.' }
+        },
+        {
+          id: 'rank',
+          name: 'rank',
+          prefix: '!rank',
+          slash: '/rank',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'leveling',
+          icon: 'rank',
+          description: { en: 'Display a member’s level and experience.', ar: 'عرض مستوى العضو ونقاط الخبرة.' }
+        },
+        {
+          id: 'top',
+          name: 'top',
+          prefix: '!top',
+          slash: '/top',
+          prefixImplemented: true,
+          slashImplemented: true,
+          category: 'leveling',
+          icon: 'top',
+          description: { en: 'Display the server’s leveling leaderboard.', ar: 'عرض قائمة المتصدرين في نظام مستويات السيرفر.' }
+        }
+      ];
+
+      /* Bilingual Translations */
+      const TRANSLATIONS = {
+        en: {
+          navHome: 'Home',
+          navAbout: 'About',
+          navDartelx: 'DartelX',
+          navCommands: 'Commands',
+          navSocials: 'Socials',
+          activeLangDisplay: 'English',
+
+          ariaPrimaryNav: 'Primary Navigation',
+          ariaMobileNav: 'Mobile Navigation',
+          ariaSelectLang: 'Select Language',
+          ariaLangOptions: 'Language options',
+          ariaToggleMenu: 'Toggle Menu',
+          ariaSearchInput: 'Search DartelX commands',
+          ariaCategories: 'Command Categories',
+          ariaCopyDiscord: 'Copy Discord username eralz411',
+
+          heroTitle: 'Eralz',
+          heroAltName: '(إيرالز)',
+          heroRole: 'Discord Bot Developer',
+          heroIntro: 'Specializing in BDScript 2 and Bot Designer for Discord (BDFD), building structured, reliable, and responsive Discord bots led by DartelX.',
+          btnInviteDartelx: 'Invite DartelX',
+          btnExploreDartelx: 'Explore DartelX',
+          btnCopyUsername: 'Copy Username',
+
+          aboutEyebrow: 'Developer Profile',
+          aboutHeading: 'About Eralz',
+          aboutCard1Title: 'BDScript 2 & BDFD Engineering',
+          aboutCard1Body: 'Focused on crafting clean command logic, modular server utilities, and predictable user interactions inside Bot Designer for Discord (BDFD) using BDScript 2. Every module is designed for clarity, minimal clutter, and straightforward server administration.',
+          aboutCard2Title: 'Structured Workflows',
+          aboutCard2Body: 'Prioritizing intuitive command syntax, transparent permission boundaries, and bilingual English & Arabic accessibility for Discord communities.',
+          aboutCard2Footer: 'Prefix-first • Bilingual Ready',
+
+          prefixBadge: 'Prefix: !',
+          dartelxDesc: 'DartelX is Eralz’s primary Discord bot project, built with BDScript 2 to equip communities with essential moderation tools, server utilities, and member leveling.',
+          dartelxAreasHeading: 'Core Development Areas',
+          areaLvlTitle: 'Leveling',
+          areaLvlDesc: 'Activity progression tracking with member level and experience lookup.',
+          areaSysTitle: 'Modular Architecture',
+          areaSysDesc: 'Expandable BDScript 2 foundation prepared for structured logging and server modules.',
+
+          cmdEyebrow: 'Public Documentation',
+          cmdHeading: 'DartelX Commands',
+          cmdSubheading: 'Browse prefix (!) and slash (/) commands, filter by category, and copy available commands directly.',
+          searchPlaceholder: 'Search commands by name or description...',
+          catAll: 'All',
+          catModeration: 'Moderation',
+          catUtilities: 'Utilities',
+          catLeveling: 'Leveling',
+          showingCount: (count) => `Showing ${count} ${count === 1 ? 'command' : 'commands'}`,
+          emptyTitle: 'No matching commands found',
+          emptyDesc: 'Try searching with a different keyword or reset the active category filter.',
+          btnResetFilters: 'Reset Filters',
+
+          btnCopyCmd: 'Copy',
+          slashSoonLabel: '(Soon…)',
+
+          socialsEyebrow: 'Verified Links',
+          socialsHeading: 'Official Social Accounts',
+
+          footerIdentity: 'Eralz (إيرالز) • eralz411',
+          footerProject: 'Creator of DartelX',
+
+          toastUsernameCopied: 'Copied username: eralz411',
+          toastCmdCopied: (cmd) => `Copied command: ${cmd}`,
+          toastCopyFailed: 'Unable to copy to clipboard'
+        },
+        ar: {
+          navHome: 'الرئيسية',
+          navAbout: 'نبذة عني',
+          navDartelx: 'دارتيل إكس',
+          navCommands: 'الأوامر',
+          navSocials: 'الحسابات',
+          activeLangDisplay: 'العربية',
+
+          ariaPrimaryNav: 'التنقل الرئيسي',
+          ariaMobileNav: 'قائمة التنقل للهاتف',
+          ariaSelectLang: 'اختيار اللغة',
+          ariaLangOptions: 'خيارات اللغة',
+          ariaToggleMenu: 'فتح أو إغلاق القائمة',
+          ariaSearchInput: 'البحث في أوامر DartelX',
+          ariaCategories: 'تصنيفات الأوامر',
+          ariaCopyDiscord: 'نسخ اسم مستخدم ديسكورد eralz411',
+
+          heroTitle: 'إيرالز',
+          heroAltName: '(Eralz)',
+          heroRole: 'مطوّر بوتات ديسكورد',
+          heroIntro: 'متخصص في BDScript 2 و Bot Designer for Discord (BDFD)، أبني بوتات ديسكورد منظمة وموثوقة وعلى رأسها مشروع DartelX.',
+          btnInviteDartelx: 'دعوة DartelX',
+          btnExploreDartelx: 'استكشاف DartelX',
+          btnCopyUsername: 'نسخ اسم المستخدم',
+
+          aboutEyebrow: 'ملف المطوّر',
+          aboutHeading: 'نبذة عن إيرالز',
+          aboutCard1Title: 'تطوير BDScript 2 و BDFD',
+          aboutCard1Body: 'أركّز على بناء منطق أوامر نظيف، وأدوات سيرفر معيارية، وتجربة استخدام واضحة داخل Bot Designer for Discord (BDFD) باستخدام لغة BDScript 2، مع الحرص على البساطة وسهولة الإدارة.',
+          aboutCard2Title: 'هيكلة منظمة',
+          aboutCard2Body: 'إعطاء الأولوية لصياغة الأوامر الواضحة، وتحديد الصلاحيات بدقة، ودعم اللغتين العربية والإنجليزية لمجتمعات ديسكورد.',
+          aboutCard2Footer: 'أوامر البادئة • دعم ثنائي اللغة',
+
+          prefixBadge: 'البادئة: !',
+          dartelxDesc: 'DartelX هو المشروع الرئيسي للمطوّر إيرالز، مبني بلغة BDScript 2 لتزويد السيرفرات بأدوات الإدارة الأساسية، والخدمات المساعدة، ونظام المستويات.',
+          dartelxAreasHeading: 'مجالات التطوير الأساسية',
+          areaLvlTitle: 'المستويات والخبرة',
+          areaLvlDesc: 'متابعة تفاعل الأعضاء وعرض المستوى ونقاط الخبرة.',
+          areaSysTitle: 'بنية قابلة للتوسع',
+          areaSysDesc: 'أساس برمجي مرن بلغة BDScript 2 مهيأ لإضافة السجلات والأنظمة المعيارية.',
+
+          cmdEyebrow: 'التوثيق العام',
+          cmdHeading: 'أوامر DartelX',
+          cmdSubheading: 'تصفّح أوامر البادئة (!) والـ Slash (/)، وصنّفها حسب القسم، وانسخ الأوامر المتاحة مباشرة.',
+          searchPlaceholder: 'ابحث عن أمر بالاسم أو الوصف...',
+          catAll: 'الكل',
+          catModeration: 'الإدارة',
+          catUtilities: 'الأدوات',
+          catLeveling: 'المستويات',
+          showingCount: (count) => `عرض ${count} ${count === 1 ? 'أمر' : 'أوامر'}`,
+          emptyTitle: 'لم يتم العثور على أوامر مطابقة',
+          emptyDesc: 'جرّب البحث بكلمة أخرى أو أعد ضبط فلتر التصنيف.',
+          btnResetFilters: 'إعادة ضبط الفلتر',
+
+          btnCopyCmd: 'نسخ',
+          slashSoonLabel: '(قريبًا…)',
+
+          socialsEyebrow: 'الروابط الرسمية',
+          socialsHeading: 'الحسابات الرسمية',
+
+          footerIdentity: 'إيرالز (Eralz) • eralz411',
+          footerProject: 'مطوّر DartelX',
+
+          toastUsernameCopied: 'تم نسخ اسم المستخدم: eralz411',
+          toastCmdCopied: (cmd) => `تم نسخ الأمر: ${cmd}`,
+          toastCopyFailed: 'تعذّر النسخ إلى الحافظة'
+        }
+      };
+
+      /* State & DOM References */
+      let currentLang = getSavedLanguage();
+      let activeCategory = 'all';
+      let searchQuery = '';
+      let toastTimer = null;
+
+      const htmlEl = document.documentElement;
+      const langDropdownWrap = document.getElementById('langDropdownWrap');
+      const langBtn = document.getElementById('langBtn');
+      const currentLangText = document.getElementById('currentLangText');
+      const langPopover = document.getElementById('langPopover');
+      const langOptions = langPopover.querySelectorAll('.lang-option');
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const menuBarsIcon = document.getElementById('menuBarsIcon');
+      const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+      const searchInput = document.getElementById('commandSearchInput');
+      const categoryTabs = document.querySelectorAll('.filter-tab');
+      const commandsGrid = document.getElementById('commandsGrid');
+      const commandCountLabel = document.getElementById('commandCountLabel');
+      const emptyCommandsState = document.getElementById('emptyCommandsState');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+
+      const toastEl = document.getElementById('mochaToast');
+      const toastIconEl = document.getElementById('mochaToastIcon');
+      const toastTextEl = document.getElementById('mochaToastText');
+
+      /* Clipboard Helper & Toast (iOS Safari + Sandboxed Canvas compatible) */
+      function fallbackCopy(text) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.top = '0';
+          textarea.style.left = '0';
+          textarea.style.width = '2em';
+          textarea.style.height = '2em';
+          textarea.style.padding = '0';
+          textarea.style.border = 'none';
+          textarea.style.outline = 'none';
+          textarea.style.boxShadow = 'none';
+          textarea.style.background = 'transparent';
+          textarea.style.opacity = '0.01';
+          textarea.style.fontSize = '16px';
+          document.body.appendChild(textarea);
+
+          textarea.focus();
+          textarea.select();
+          try {
+            textarea.setSelectionRange(0, text.length);
+          } catch (e) {}
+
+          const copied = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          return Boolean(copied);
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function copyTextToClipboard(text) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          return navigator.clipboard.writeText(text).then(
+            () => true,
+            () => fallbackCopy(text)
+          );
+        }
+        return Promise.resolve(fallbackCopy(text));
+      }
+
+      function showToast(message, isSuccess = true) {
+        toastTextEl.textContent = message;
+        toastIconEl.innerHTML = getIconSVG(isSuccess ? 'check' : 'error', 'button');
+        toastEl.classList.toggle('is-error', !isSuccess);
+        toastEl.classList.add('is-visible');
+
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('is-visible');
+        }, 2600);
+      }
+
+      /* Navigation & Language Popover Controllers */
+      function setLangPopoverOpen(open) {
+        langBtn.setAttribute('aria-expanded', String(open));
+        langPopover.classList.toggle('is-open', open);
+        if (open) setMobileDrawerOpen(false);
+      }
+
+      function setMobileDrawerOpen(open) {
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileDrawer.classList.toggle('hidden', !open);
+        menuBarsIcon.classList.toggle('hidden', open);
+        menuCloseIcon.classList.toggle('hidden', !open);
+        if (open) setLangPopoverOpen(false);
+      }
+
+      langBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = langBtn.getAttribute('aria-expanded') === 'true';
+        setLangPopoverOpen(!isOpen);
+      });
+
+      langOptions.forEach((opt) => {
+        opt.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          applyLanguage(opt.getAttribute('data-lang'));
+          setLangPopoverOpen(false);
+        });
+      });
+
+      mobileMenuBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        setMobileDrawerOpen(!isExpanded);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (langDropdownWrap && !langDropdownWrap.contains(e.target)) {
+          setLangPopoverOpen(false);
+        }
+        if (mobileDrawer && mobileMenuBtn && !mobileDrawer.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+          setMobileDrawerOpen(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (langBtn.getAttribute('aria-expanded') === 'true') {
+            setLangPopoverOpen(false);
+            langBtn.focus();
+          }
+          if (mobileMenuBtn.getAttribute('aria-expanded') === 'true') {
+            setMobileDrawerOpen(false);
+            mobileMenuBtn.focus();
+          }
+        }
+      });
+
+      /* Render Commands Dashboard */
+      function getCategoryLabel(catKey, t) {
+        if (catKey === 'moderation') return t.catModeration;
+        if (catKey === 'utilities') return t.catUtilities;
+        if (catKey === 'leveling') return t.catLeveling;
+        return catKey;
+      }
+
+      function renderCommands() {
+        const t = TRANSLATIONS[currentLang];
+        const query = searchQuery.trim().toLowerCase();
+
+        const filtered = DARTELX_COMMANDS.filter((cmd) => {
+          const matchesCat = activeCategory === 'all' || cmd.category === activeCategory;
+          if (!matchesCat) return false;
+          if (!query) return true;
+
+          const prefixName = cmd.prefix.toLowerCase();
+          const slashName = cmd.slash.toLowerCase();
+          const plainName = cmd.name.toLowerCase();
+          const descEn = cmd.description.en.toLowerCase();
+          const descAr = cmd.description.ar.toLowerCase();
+
+          return (
+            prefixName.includes(query) ||
+            slashName.includes(query) ||
+            plainName.includes(query) ||
+            descEn.includes(query) ||
+            descAr.includes(query)
+          );
+        });
+
+        commandCountLabel.textContent = t.showingCount(filtered.length);
+
+        if (filtered.length === 0) {
+          commandsGrid.innerHTML = '';
+          commandsGrid.classList.add('hidden');
+          emptyCommandsState.classList.remove('hidden');
+          return;
+        }
+
+        emptyCommandsState.classList.add('hidden');
+        commandsGrid.classList.remove('hidden');
+
+        commandsGrid.innerHTML = filtered
+          .map((cmd) => {
+            const prefixCmd = cmd.prefix;
+            const slashCmd = cmd.slash;
+            const copyTargetCmd = cmd.slashImplemented ? slashCmd : prefixCmd;
+            const catLabel = getCategoryLabel(cmd.category, t);
+
+            return `
+              <article class="cmd-card" data-cmd-id="${cmd.id}">
+                <div class="cmd-top">
+                  <div class="cmd-title-group">
+                    ${getIconSVG(cmd.icon, 'command')}
+                    <div class="cmd-title-stack">
+                      <div class="cmd-slash-row">
+                        <code dir="ltr" class="cmd-slash-title mono">${slashCmd}</code>
+                        ${!cmd.slashImplemented ? `<span class="cmd-soon-label">${t.slashSoonLabel}</span>` : ''}
+                      </div>
+                      ${cmd.prefixImplemented ? `<code dir="ltr" class="cmd-prefix-sub mono">${prefixCmd}</code>` : ''}
+                    </div>
+                  </div>
+                  <span class="cmd-cat-badge">${catLabel}</span>
+                </div>
+
+                <p class="cmd-desc">${cmd.description[currentLang]}</p>
+
+                <div class="cmd-actions">
+                  <button
+                    type="button"
+                    class="copy-cmd-btn btn-cmd"
+                    data-command="${copyTargetCmd}"
+                    aria-label="${t.btnCopyCmd} ${copyTargetCmd}"
+                  >
+                    <span class="copy-cmd-icon-wrap" style="display:inline-flex;">
+                      ${getIconSVG('copy', 'button')}
+                    </span>
+                    <span>${t.btnCopyCmd}</span>
+                  </button>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      /* Language Synchronization */
+      function applyLanguage(lang) {
+        currentLang = lang === 'ar' ? 'ar' : 'en';
+        saveLanguage(currentLang);
+
+        htmlEl.setAttribute('lang', currentLang);
+        htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+        const t = TRANSLATIONS[currentLang];
+        currentLangText.textContent = t.activeLangDisplay;
+        searchInput.placeholder = t.searchPlaceholder;
+
+        document.getElementById('desktopNav').setAttribute('aria-label', t.ariaPrimaryNav);
+        mobileDrawer.setAttribute('aria-label', t.ariaMobileNav);
+        langBtn.setAttribute('aria-label', t.ariaSelectLang);
+        langPopover.setAttribute('aria-label', t.ariaLangOptions);
+        mobileMenuBtn.setAttribute('aria-label', t.ariaToggleMenu);
+        searchInput.setAttribute('aria-label', t.ariaSearchInput);
+        document.getElementById('categoryTabs').setAttribute('aria-label', t.ariaCategories);
+        document.getElementById('copyDiscordCardBtn').setAttribute('aria-label', t.ariaCopyDiscord);
+
+        langOptions.forEach((opt) => {
+          opt.setAttribute('aria-checked', String(opt.getAttribute('data-lang') === currentLang));
+        });
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (typeof t[key] === 'string') {
+            el.textContent = t[key];
+          }
+        });
+
+        renderCommands();
+      }
+
+      /* Interactive Listeners */
+      const copyUsernameHeroIcon = document.getElementById('copyUsernameHeroIcon');
+      const copyDiscordCardIcon = document.getElementById('copyDiscordCardIcon');
+      let copyUsernameResetTimer = null;
+
+      function handleCopyUsername(e) {
+        if (e) e.preventDefault();
+        const t = TRANSLATIONS[currentLang];
+        copyTextToClipboard('eralz411').then((success) => {
+          if (!success) {
+            showToast(t.toastCopyFailed, false);
+            return;
+          }
+          showToast(t.toastUsernameCopied, true);
+          copyUsernameHeroIcon.innerHTML = getIconSVG('check', 'button');
+          copyDiscordCardIcon.innerHTML = MOCHA_ICONS.check('url(#mochaIconGrad)', 'nav-icon', 20);
+
+          if (copyUsernameResetTimer) clearTimeout(copyUsernameResetTimer);
+          copyUsernameResetTimer = setTimeout(() => {
+            copyUsernameHeroIcon.innerHTML = getIconSVG('copy', 'button');
+            copyDiscordCardIcon.innerHTML = MOCHA_ICONS.copy('url(#mochaIconGrad)', 'nav-icon', 20);
+          }, 1800);
+        });
+      }
+
+      document.getElementById('copyUsernameHeroBtn').addEventListener('click', handleCopyUsername);
+      document.getElementById('copyDiscordCardBtn').addEventListener('click', handleCopyUsername);
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderCommands();
+      });
+
+      categoryTabs.forEach((tab) => {
+        tab.addEventListener('click', (e) => {
+          e.preventDefault();
+          activeCategory = tab.getAttribute('data-category');
+          categoryTabs.forEach((btn) => {
+            const isSelected = btn === tab;
+            btn.classList.toggle('is-active', isSelected);
+            btn.setAttribute('aria-selected', String(isSelected));
+            btn.setAttribute('aria-pressed', String(isSelected));
+          });
+          renderCommands();
+        });
+      });
+
+      resetFiltersBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        searchQuery = '';
+        searchInput.value = '';
+        activeCategory = 'all';
+        categoryTabs.forEach((btn) => {
+          const isAll = btn.getAttribute('data-category') === 'all';
+          btn.classList.toggle('is-active', isAll);
+          btn.setAttribute('aria-selected', String(isAll));
+          btn.setAttribute('aria-pressed', String(isAll));
+        });
+        renderCommands();
+      });
+
+      commandsGrid.addEventListener('click', (e) => {
+        const copyBtn = e.target.closest('.copy-cmd-btn');
+        if (copyBtn) {
+          e.preventDefault();
+          const cmdText = copyBtn.getAttribute('data-command');
+          const iconWrap = copyBtn.querySelector('.copy-cmd-icon-wrap');
+          const t = TRANSLATIONS[currentLang];
+
+          copyTextToClipboard(cmdText).then((success) => {
+            if (!success) {
+              showToast(t.toastCopyFailed, false);
+              return;
+            }
+            showToast(t.toastCmdCopied(cmdText), true);
+            if (iconWrap) {
+              iconWrap.innerHTML = getIconSVG('check', 'button');
+              setTimeout(() => {
+                if (iconWrap.isConnected) {
+                  iconWrap.innerHTML = getIconSVG('copy', 'button');
+                }
+              }, 1600);
+            }
+          });
+        }
+      });
+
+      /* Reliable In-Page Section Navigation (Canvas & iOS Safari) */
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+          const hash = anchor.getAttribute('href');
+          if (!hash || hash === '#') return;
+          e.preventDefault();
+          setMobileDrawerOpen(false);
+          setLangPopoverOpen(false);
+
+          if (hash === '#top') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+
+          const targetEl = document.querySelector(hash);
+          if (targetEl) {
+            const headerOffset = 84;
+            const elementPosition = targetEl.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({ top: Math.max(0, offsetPosition), behavior: 'smooth' });
+          }
+        });
+      });
+
+      /* Enable iOS Safari active/click synthesis on touch devices */
+      document.addEventListener('touchstart', function () {}, { passive: true });
+
+      applyLanguage(currentLang);
+    })();
+  </script>
+</body>
+</html>
